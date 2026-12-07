@@ -6,7 +6,8 @@ wire Sum, Cout;
 full_adder uut(A, B, Cin, Sum, Cout);
 
 integer i;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("A=%b B=%b Cin=%b Sum=%b Cout=%b",
     A, B, Cin, Sum, Cout);
