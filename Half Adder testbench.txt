@@ -4,7 +4,8 @@ reg A, B;
 wire Sum, Carry;
 
 half_adder uut(A, B, Sum, Carry);
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("A=%b B=%b Sum=%b Carry=%b",
     A, B, Sum, Carry);
