@@ -7,7 +7,8 @@ wire Y;
 mux_8x1 uut(I, S, Y);
 
 integer i;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     I = 8'b10110101;
 
