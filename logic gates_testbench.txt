@@ -8,7 +8,8 @@ logic_gates uut(
     A, B, AND_out, OR_out, NOT_out,
     NAND_out, NOR_out, XOR_out, XNOR_out
 );
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("A=%b B=%b AND=%b OR=%b NOT=%b NAND=%b NOR=%b XOR=%b XNOR=%b",
     A,B,AND_out,OR_out,NOT_out,NAND_out,NOR_out,XOR_out,XNOR_out);
