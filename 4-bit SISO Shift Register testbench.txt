@@ -6,7 +6,8 @@ wire SO;
 SISO_4bit uut(CLK, RESET, SI, SO);
 
 always #5 CLK = ~CLK;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     CLK=0;
     RESET=1;
