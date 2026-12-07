@@ -6,7 +6,8 @@ wire [3:0] Q;
 async_counter_4bit uut(CLK, RESET, Q);
 
 always #5 CLK = ~CLK;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     CLK=0;
     RESET=0;
