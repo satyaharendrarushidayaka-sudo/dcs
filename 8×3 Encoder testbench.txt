@@ -6,7 +6,8 @@ wire [2:0] Y;
 encoder_8x3 uut(D, Y);
 
 integer i;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("D=%b Y=%b", D, Y);
 
