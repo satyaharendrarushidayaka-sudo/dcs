@@ -4,7 +4,8 @@ reg [3:0] A, B;
 wire Greater, Equal, Less;
 
 comparator_4bit uut(A, B, Greater, Equal, Less);
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("A=%d B=%d Greater=%b Equal=%b Less=%b",
     A, B, Greater, Equal, Less);
