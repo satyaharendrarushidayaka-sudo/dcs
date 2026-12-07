@@ -7,7 +7,8 @@ wire [3:0] Y;
 decoder_2x4 uut(A, EN, Y);
 
 integer i;
-
+$dumpfile("wave.vcd");
+$dumpvars(0, tb_logic_gates);
 initial begin
     $monitor("EN=%b A=%b Y=%b", EN, A, Y);
 
